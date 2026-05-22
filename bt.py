@@ -36,7 +36,7 @@ while True:
     quantity = int(input("Nhập số lượng sản phẩm của thùng: "))
     if quantity == 0:
         break
-    elif quantity == 0:
+    elif quantity < 0:
         print("Số lượng không hợp lệ, bỏ qua thùng này !")
         continue
 
